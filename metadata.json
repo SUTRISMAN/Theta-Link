@@ -1,0 +1,6 @@
+{
+  "name": "NeracaScope",
+  "description": "Platform analisa fundamental saham dan laporan keuangan otomatis dengan data key statistics dari IDX, Yahoo Finance, Google Finance, dan TradingView.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
